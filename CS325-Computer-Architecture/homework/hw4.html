@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>CS325 HW4</title>
+<style>
+body{font-family:Arial,sans-serif;font-size:12pt;color:#000;margin:40px;line-height:1.4}
+h3{margin:12px 0 3px;font-size:12pt}
+p,ul{margin:2px 0 5px}
+ul{padding-left:22px}
+</style></head><body>
+<p><b>CS325 - Homework 4</b><br>Name: Naser Salamat<br>ID: 2192115811</p>
+
+<h3>1.</h3>
+<p>First step (1-way to 2-way) cuts misses a lot, later steps help less. Associativity only removes conflict misses, the rest (compulsory, capacity) stay.</p>
+
+<h3>2.</h3>
+<p>Split: separate instruction and data caches, both accessed same cycle. Combined: one shared cache, better space use but they can conflict.</p>
+
+<h3>3.</h3>
+<p>Temporal: recently used data is used again soon. Spatial: nearby data is used soon. Cache keeps recent data and loads whole blocks, so hit rate is high.</p>
+
+<h3>4.</h3>
+<p>SRAM: fastest, expensive, small (cache). DRAM: slower, cheaper, needs refresh (main memory). Disk: slowest, cheapest, huge, non-volatile (storage).</p>
+
+<h3>5.</h3>
+<p>Each block has one place. Index picks the line. If valid bit = 1 and tag matches, it's a hit. Otherwise it's a miss: load block from memory, update tag, set valid = 1.</p>
+
+<h3>6.</h3>
+<ul>
+<li>L1 small for fast hit time, L2 catches its misses.</li>
+<li>L1 small block = small miss penalty. L2 bigger block = lower miss rate.</li>
+</ul>
+
+<h3>7.</h3>
+<p>Possible: TLB hit/PT hit/cache hit or miss, TLB miss/PT hit/cache hit or miss, TLB miss/PT miss/cache miss (page fault).<br>
+Impossible: TLB hit with PT miss, PT miss with cache hit.</p>
+
+<h3>8.</h3>
+<p>Compulsory: first access. Capacity: cache too small. Conflict: blocks map to same set. Associativity affects conflict misses.</p>
+
+<h3>9.</h3>
+<p>Write-back: fewer memory writes, less bandwidth. Write-through: simple, memory always up to date.</p>
+
+<h3>10.</h3>
+<ul>
+<li>Ignoring memory behavior when writing code.</li>
+<li>Forgetting byte addressing / block size when simulating cache.</li>
+<li>Shared cache associativity less than number of cores.</li>
+<li>Using AMAT for out-of-order CPUs.</li>
+<li>Fallacy: real disk failure rates match specs.</li>
+</ul>
+
+<h3>11.</h3>
+<p>Huge blocks = few blocks in cache. Each miss loads unused data and kicks out useful blocks, so miss rate goes up.</p>
+</body></html>
