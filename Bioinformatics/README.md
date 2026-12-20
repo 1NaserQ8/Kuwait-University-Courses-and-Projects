@@ -1,4 +1,4 @@
-# Bioinformatics (Fall 2026)
+# CS496 – Topics in Computer Science I: Bioinformatics (Fall 2026)
 
 Biological data, databases, sequence alignment and phylogenetics. Instructor: Dr. Reem Aldaihani.
 
